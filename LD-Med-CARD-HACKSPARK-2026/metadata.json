@@ -1,0 +1,6 @@
+{
+  "name": "MEDI-PROFILE",
+  "description": "A Unified Digital Medical Identity and Secure Healthcare Information Management System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
